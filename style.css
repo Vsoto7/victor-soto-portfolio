@@ -38,6 +38,11 @@ nav a:hover{text-decoration:underline}
 .stage{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px 56px;align-items:center;padding-top:20px}
 h1{font-size:clamp(64px,10.6vw,150px);line-height:.84;margin-left:-.04em}
 .intro p{max-width:48ch;margin:28px 0 24px;font-size:18px}
+.about{display:grid;grid-template-columns:172px minmax(0,1fr);gap:28px;align-items:center;margin:28px 0 24px}
+.about p{margin:0}
+.badge{background:#fff;padding:26px 10px 10px;border-bottom:12px solid var(--red);position:relative}
+.badge::before{content:"";position:absolute;top:9px;left:50%;width:44px;height:9px;margin-left:-22px;border-radius:5px;background:var(--navy)}
+.badge img{display:block;width:100%;height:auto}
 .intro .hint{margin:12px 0 0;font-size:16px}
 .machine{width:100%;max-width:500px;justify-self:center}
 .clock{display:block;width:100%;position:relative;z-index:1}
@@ -133,6 +138,8 @@ footer h2+p{margin-top:16px;font-size:18px}
 @media(max-width:760px){
   .stage,.job,.schools{grid-template-columns:minmax(0,1fr)}
   h1{font-size:clamp(56px,21vw,150px)}
+  .about{grid-template-columns:minmax(0,1fr)}
+  .badge{width:180px}
   nav{gap:0 18px;font-size:16px}
   .store .text{order:0}
   .job,#skills,#education,footer{padding-block:60px}
