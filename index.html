@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victor Soto</title>
+<meta name="claude:search" content="Personal portfolio website for Victor Soto, a timekeeping analyst with operations and web development experience. Visitors press a working punch clock to stamp his career onto a time card, then scroll past a calendar, shoeboxes and denim that illustrate each job. Navy, denim, charcoal and steel with dark red accents. Also called an online resume or CV site.">
+<meta name="description" content="Victor Soto is a timekeeping analyst in New York with nine years in retail operations and five in web development.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#experience">Skip to experience</a>
+
+<header class="hero">
+  <nav aria-label="Main">
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="stage">
+    <div class="intro">
+      <h1>Victor Soto</h1>
+      <p>I make sure the hours, the pay and the reports add up. I’m a timekeeping analyst at NYC Administration for Children’s Services, with nine years in retail operations and five in web development behind me.</p>
+      <button type="button" id="punch">Punch the clock</button>
+      <p class="hint" id="hint" aria-live="polite">Each punch stamps the next stop in my career.</p>
+    </div>
+
+    <div class="machine" id="machine">
+      <svg class="clock" viewBox="0 0 480 330" role="img" aria-label="A punch clock showing the current time in New York">
+        <rect x="430" y="120" width="42" height="22" fill="#c6ced6"/>
+        <g id="lever"><rect x="452" y="70" width="18" height="70" fill="#c6ced6"/><circle cx="461" cy="62" r="19" fill="#c9362b"/></g>
+        <path d="M70 10H410Q440 10 440 40V250L470 296V330H10V296L40 250V40Q40 10 70 10Z" fill="#8896a4"/>
+        <path d="M40 250H440L470 296V330H10V296Z" fill="#667483"/>
+        <circle cx="240" cy="134" r="110" fill="#131c2b"/>
+        <circle cx="240" cy="134" r="98" fill="#fff"/>
+        <g id="ticks" stroke="#131c2b" stroke-width="6"></g>
+        <text x="240" y="184" text-anchor="middle" font-size="15" font-weight="600" fill="#131c2b">New York</text>
+        <g stroke="#131c2b" stroke-linecap="round">
+          <line id="hour" x1="240" y1="134" x2="240" y2="84" stroke-width="12"/>
+          <line id="minute" x1="240" y1="134" x2="240" y2="58" stroke-width="8"/>
+        </g>
+        <line id="second" x1="240" y1="152" x2="240" y2="50" stroke="#c9362b" stroke-width="3"/>
+        <circle cx="240" cy="134" r="8" fill="#c9362b"/>
+        <circle cx="68" cy="38" r="7" fill="#dfe4e9"/><circle cx="412" cy="38" r="7" fill="#dfe4e9"/>
+        <rect x="58" y="300" width="364" height="30" rx="4" fill="#131c2b"/>
+      </svg>
+
+      <!-- TIME CARD: one row per stop, in the order they get stamped -->
+      <div class="card" id="card">
+        <table>
+          <thead><tr><th>In</th><th>Out</th><th>Where</th></tr></thead>
+          <tbody>
+            <tr><td>Sep 2014</td><td>Feb 2020</td><td>Urban Sole, developer</td></tr>
+            <tr><td>Sep 2014</td><td>Dec 2023</td><td>Foot Locker, operations</td></tr>
+            <tr><td>Jan 2016</td><td>Aug 2019</td><td>LaGuardia, associate’s</td></tr>
+            <tr><td>Jan 2020</td><td>Spring 2027</td><td>Baruch, bachelor’s</td></tr>
+            <tr><td>Jul 2022</td><td>Dec 2022</td><td>Columbia, web development</td></tr>
+            <tr><td>Dec 2023</td><td>Still in</td><td>Children’s Services, analyst</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="experience">
+  <section class="job acs">
+    <div class="art">
+      <div class="calendar">
+        <p id="monthname">This month</p>
+        <div id="days" aria-hidden="true"></div>
+      </div>
+      <p class="caption">20% less manual work is like getting every Friday back.</p>
+    </div>
+    <div class="text">
+      <h2>Timekeeping Analyst</h2>
+      <p class="where">NYC Administration for Children’s Services, New York<br>December 2023 to present</p>
+      <p class="result">Streamlined reporting with Excel pivot tables, formulas and Access, cutting manual work by 20%.</p>
+      <ul>
+        <li>Keep timekeeping and payroll data accurate and moving across CityTime, the Payroll Management System (PMS) and the Report Management Distribution System (RMDS).</li>
+        <li>Create the policy documents, pay calendars and holiday calendars that departments use, and make them easier to find on the intranet.</li>
+        <li>Partner with other teams to improve how work gets done while staying within city regulations.</li>
+        <li>Track down system discrepancies and fix them, so the data can be trusted.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="job store">
+    <div class="art">
+      <svg class="shoe" viewBox="0 0 300 146" aria-hidden="true">
+        <path d="M84 34L100 8L122 20L112 50Z" fill="#fff"/>
+        <path d="M24 118C16 90 24 58 32 28C50 40 72 38 92 22C108 50 132 66 160 72C204 80 264 84 274 118Z" fill="#3f6ba3"/>
+        <path d="M24 118C16 90 24 58 32 28L58 34C52 66 54 94 62 118Z" fill="#c6ced6"/>
+        <path d="M216 118C216 98 226 86 240 83C262 90 272 102 274 118Z" fill="#c6ced6"/>
+        <path d="M92 118C104 96 132 88 168 96" fill="none" stroke="#c6ced6" stroke-width="11" stroke-linecap="round"/>
+        <g stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M96 48L114 34M108 61L126 47M124 72L140 57M142 80L156 65"/></g>
+        <path d="M18 114H278Q288 128 276 140H30Q14 138 18 114Z" fill="#fff"/>
+        <path d="M21 129H282" stroke="#c9362b" stroke-width="5"/>
+      </svg>
+      <div class="boxes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i class="gone"></i><i></i><i></i><i class="gone"></i><i class="gone"></i></div>
+      <p class="caption">Every 10 inventory mix-ups became 7.</p>
+    </div>
+    <div class="text">
+      <h2>Assistant Operations Manager</h2>
+      <p class="where">Foot Locker, New York<br>September 2014 to December 2023</p>
+      <p class="result">Cut inventory discrepancies by 30% and made store operations 25% more efficient.</p>
+      <ul>
+        <li>Used sales data to spot trends and guide decisions, driving 15% annual revenue growth.</li>
+        <li>Led the switch to digital scheduling and reporting, cutting administrative work by 40%.</li>
+        <li>Trained and supervised more than 15 employees and raised the team’s productivity by 20%.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="job denim">
+    <div class="art">
+      <div class="pocket">
+        <p>Load time before</p><div class="zip"></div>
+        <p>Load time after</p><div class="zip short"></div>
+        <b>40% shorter</b>
+      </div>
+    </div>
+    <div class="text">
+      <h2>Junior Full Stack Developer</h2>
+      <p class="where">Urban Sole &amp; Denim Bar, Brooklyn<br>September 2014 to February 2020</p>
+      <p class="result">Cut load times by 40% by tuning database queries, compressing resources and refactoring code.</p>
+      <ul>
+        <li>Built and maintained full-stack web applications, then moved them from JavaScript to Python so they could scale and stay easy to maintain.</li>
+        <li>Connected frontend and backend systems with RESTful APIs, speeding up reporting by 15%.</li>
+        <li>Designed responsive, easy-to-use websites that lifted mobile traffic by 20%.</li>
+        <li>Worked on every stage of the software lifecycle, including debugging, deployment and updates, and delivered on time.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS: to add this section, delete this line and the matching "end projects" line, then fill it in.
+       Also add <a href="#projects">Projects</a> to the nav at the top.
+  <section id="projects" class="job">
+    <div class="art"><img src="your-picture.png" alt="Describe the picture"></div>
+    <div class="text">
+      <h2>Project name</h2>
+      <p class="where">Course or client<br>Month and year</p>
+      <p class="result">What you found or built, in one sentence.</p>
+      <ul>
+        <li>What you did yourself.</li>
+        <li>Tools you used.</li>
+      </ul>
+    </div>
+  </section>
+  end projects -->
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="rack">
+      <div><article><h3>Payroll and timekeeping</h3><ul><li>CityTime</li><li>Payroll Management System (PMS)</li><li>Report Management Distribution System (RMDS)</li></ul></article></div>
+      <div><article><h3>Data and reporting</h3><ul><li>Excel pivot tables and formulas</li><li>Access</li><li>Sales trend analysis</li><li>Technical documents</li><li>Presentations</li></ul></article></div>
+      <div><article><h3>Operations</h3><ul><li>Process optimization</li><li>Inventory control</li><li>Scheduling</li><li>Training and supervising staff</li><li>Regulatory compliance</li></ul></article></div>
+      <div><article><h3>Web development</h3><ul><li>JavaScript and Python</li><li>RESTful APIs</li><li>Database query optimization</li><li>Responsive design</li><li>Debugging and deployment</li></ul></article></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="schools">
+      <div><p class="pennant">Baruch</p><h3>Bachelor’s degree, Operations Management and Analytics</h3><p>CUNY Baruch College, New York</p><p>January 2020 to present<br>Graduating spring 2027</p></div>
+      <div><p class="pennant">Columbia</p><h3>Certificate, Full-Stack Web Development</h3><p>Columbia University, New York<br>24-week intensive program</p><p>July 2022 to December 2022</p></div>
+      <div><p class="pennant">LaGuardia</p><h3>Associate’s degree, Business Administration</h3><p>CUNY LaGuardia Community College, Queens</p><p>January 2016 to August 2019</p></div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <h2>Before you clock out</h2>
+  <p><a class="mail" href="mailto:Vsoto7697@gmail.com">Vsoto7697@gmail.com</a></p>
+  <p class="links"><button type="button" id="copy">Copy email</button> <a href="https://www.linkedin.com/in/victor-soto-483066120/">LinkedIn profile</a> <span>East Elmhurst, New York</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
