@@ -1,17 +1,24 @@
 # Victor Soto portfolio
 
-Plain HTML, CSS and JavaScript. Nothing to install.
+**See it live: [vsoto7.github.io/victor-soto-portfolio](https://vsoto7.github.io/victor-soto-portfolio/)**
+
+My portfolio website. I'm a timekeeping analyst in New York with a background in retail operations and web development, graduating from Baruch College in spring 2027 with a degree in Operations Management and Analytics.
+
+Press "Punch the clock" on the first screen to stamp each stop in my career onto the time card.
+
+## Built with
+
+Plain HTML, CSS and JavaScript, with no frameworks and nothing to install.
 
 - `index.html`: all the text
-- `style.css`: colors and layout (colors are at the top)
+- `style.css`: colors and layout
 - `script.js`: the punch clock, the calendar and the copy button
+- `bungee.woff2` and `archivo.woff2`: the fonts, with their licenses
 
-## Open it in VS Code
+## Run it on your computer
 
-1. Clone or download this repository.
-2. In VS Code, choose File > Open Folder and pick it.
-3. Double-click `index.html` in your file explorer to see it in a browser. Refresh after you save a change.
+Download this repository and open `index.html` in a browser.
 
-## Put it online free with GitHub Pages
+## Contact
 
-In this repository on GitHub, go to Settings > Pages, choose the `main` branch, and save.
+[LinkedIn](https://www.linkedin.com/in/victor-soto-483066120/)
